@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         // A REMPLACER par ton identifiant Docker Hub
-	DOCKER_USER = 'ton_identifiant_dockerhub'
+	DOCKER_USER = 'ounahinho'
         IMAGE       = "${DOCKER_USER}/convertisseur-temperature"
         CONTAINER   = "test-convertisseur-${BUILD_NUMBER}"
     }
